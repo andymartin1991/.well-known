@@ -1,11 +1,16 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "com.andymarcial.voxgamer",
-      "sha256_cert_fingerprints":
-      ["DA:4B:15:70:F1:A9:D5:B9:80:93:23:0F:DA:FA:ED:8B:C2:6B:3C:05:83:7A:44:E0:F8:B2:B5:7B:DA:46:90:09"]
+      "sha256_cert_fingerprints": [
+        "75:B3:84:12:9E:BF:C9:B7:56:C1:73:58:2E:D5:29:DF:45:F2:B0:6A:98:96:4D:D4:06:C8:26:78:54:39:B1:6E",
+        "5F:17:E1:A5:75:D6:A9:21:E0:06:0D:7D:BB:F4:55:C7:0C:C9:27:19:D5:71:13:E2:E1:D2:46:05:CC:03:09:97",
+        "DA:4B:15:70:F1:A9:D5:B9:80:93:23:0F:DA:FA:ED:8B:C2:6B:3C:05:83:7A:44:E0:F8:B2:B5:7B:DA:46:90:09"
+      ]
     }
   }
 ]
